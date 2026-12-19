@@ -122,4 +122,9 @@ def antenna(side, col):
 antenna(-1, "#e8606a")
 antenna(1, "#8a4fff")
 
+penup()
+goto(0, -20)
+color("yellow")
+write("!!! I am Butterfly !!!", align="center", font=("Arial", 20, "bold"))
+
 done()
